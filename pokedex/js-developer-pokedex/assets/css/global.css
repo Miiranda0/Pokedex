@@ -1,0 +1,68 @@
+/* ===== LISTA DE POKÉMONS ===== */
+.pokemons {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+/* ===== CARD DO POKÉMON ===== */
+.pokemon {
+  background-color: #f0f0f0;
+  border-radius: 1rem;
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.pokemon .number {
+  font-weight: bold;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.pokemon .name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-transform: capitalize;
+  margin: 0.5rem 0;
+}
+
+.pokemon .detail {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pokemon .types {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pokemon .types .type {
+  background-color: rgba(0, 0, 0, 0.1);
+  border-radius: 0.5rem;
+  padding: 0.3rem 0.6rem;
+  margin: 0.2rem 0;
+  font-size: 0.8rem;
+  text-transform: capitalize;
+}
+
+.pokemon img {
+  max-width: 120px;
+  transition: transform 0.2s ease;
+}
+
+/* ===== EFEITO HOVER (zoom + giro rápido) ===== */
+.pokemon:hover {
+  transform: scale(1.1) rotate(3deg);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.pokemon:hover img {
+  transform: rotate(-8deg) scale(1.15);
+}
